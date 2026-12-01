@@ -1,6 +1,6 @@
 interface:
-  display_name: "FigFox-Gen-skill V4"
-  short_description: "Methodology figures with modular Creative Director"
-  default_prompt: "Use $FigFox-Gen-skill V4 to deliver this Methodology figure as native editable SVG, continue at my requested stage, use the modular Creative Director with reference-calibrated type and stroke, parallelise only independent work, inspect tiny layouts only before generation, and preserve annotation-only or selected-image SVG conversion scope."
+  display_name: "FigFox-Gen-skill"
+  short_description: "Scientific figures with scene imagery and editable SVG"
+  default_prompt: "Use $FigFox-Gen-skill to deliver this Methodology figure as native editable SVG, continue at my requested stage, use the modular Creative Director with reference-calibrated type and stroke, parallelise only independent work, inspect tiny layouts only before generation, and preserve annotation-only or selected-image SVG conversion scope."
 policy:
   allow_implicit_invocation: true

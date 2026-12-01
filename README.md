@@ -1,25 +1,26 @@
-# FigFox-Gen-skill · V4
+# FigFox-Gen-skill
 
-Editable scientific figures from Methodology. Final deliverable: native SVG.
+An agent skill for turning research methodology into scientific figures with editable SVG text, shapes, geometry and connections, alongside embedded scene imagery where useful.
 
-[Skill](SKILL.md) · [流程 / Workflow](references/v4-workflow.md) · [绘图见解](references/v4-insights.md) · [创意师 / Director](references/v4-director.md) · [保留与弃用](references/v4-decisions.md) · [历史版本](references/versions.md)
+[中文](README_ZH.md) · [Skill instructions](SKILL.md) · [Workflow](references/v4-workflow.md) · [Drawing judgments](references/v4-insights.md) · [Creative Director](references/v4-director.md)
 
-```text
-Methodology → contribution / recognised modules → peer geometry / canvas
-  → Mermaid + text-free plan → Director + pre-generation tiny-view planning
-  → initial image → native SVG → annotation sheet
-  → annotation sheet + original → final imagination → native SVG
-  → scoped symbols / colours / confirmed mixed-corner repair
-```
+## How it works
 
-普通新图请求完成全流程；指定“只批注”“第一张直接转 SVG”“只改符号配色”则严格按该范围结束。缩小观察只用于生成前，不做生成后验收或自动重生成。
+1. Read the methodology and infer which parts the authors want readers to notice, with evidence from the prose. Distinguish those priorities from independently established novelty.
+2. Design the image–framework composition before generating: give important regions room and detail, keep reused supporting models whole, and choose concrete images, geometry or blocks for inputs, outputs and intermediate processes. Images can replace diagram regions and combine with editable geometric overlays.
+3. Plan the scientific dependencies and layout, then generate a text-free first draft that already includes the chosen imagery.
+4. Convert the draft to native SVG, annotate it, and use the annotation sheet with the original image for the planned final generation. Convert that result to SVG and finish scoped local edits.
 
-创意师按需调用配色、字体线宽、几何传导、符号与局部修复模块；不是增加顺序步骤。独立取证和同版 SVG 的分析可并行，决策与共享 SVG 修改串行。
+Mathematical indices are typeset as real subscripts and superscripts. Scene images can be embedded as independent cropped elements; arrows, geometry and labels remain editable. Illustrative examples are distinguished from measured paper results. Blind reconstruction keeps the target framework and its caption hidden.
 
-字体与线宽遵循一张真实参考的粗细范围与层级，适度收窄；最后只修确认弯折混用的转角，不改合格箭头。完整判断依据见绘图见解，不能只读流程图。
+A complete new-figure request follows the full workflow. Requests limited to annotation, conversion of a selected image, or particular local edits end at that scope. Small-layout inspection happens before generation; there is no automatic post-generation acceptance or retry loop.
+
+## Install and use
 
 ```bash
 npx skills@latest add LawrenceRiver/FigFox-Gen-skill --skill FigFox-Gen-skill
 ```
 
-GitHub Releases 不是 skill 运行依赖。当前版本不再携带旧编译器、旧测试、旧示例和大图包；通过 Git 历史读取它们。[配色库](references/palette-library.json)及[明确请求才调用的海报支线](skills/posfox-gen/SKILL.md)保留。
+Invoke `$FigFox-Gen-skill` with methodology text or a paper and the figure you need. Installation follows the current instructions on `main`; this skill is maintained directly in Git without numbered GitHub Releases.
+
+The [palette library](references/palette-library.json) supports initial exploration. The self-contained [poster branch](skills/posfox-gen/SKILL.md) is used only for explicit research-poster requests. Older implementations remain available through [Git history](references/versions.md).

@@ -10,7 +10,7 @@ For the initial text-free exploration, a suitable installed FigFox palette-libra
 
 Director chooses usually one or two dominant families, harmonious pale supports, dark meaningful marks, one restrained contrast focus and readable black/dark text. Strong colours are separated by white/neutral space; large ordinary regions may stay white. Same data identity retains its colour, but colour is not the sole carrier of identity. Derived pale tones or compatible neutrals are allowed when their source/base role and purpose are clear. Do not colour every block simply to fill the canvas, add automatic title strips or switch individual HEX values without reconsidering neighbours and emphasis.
 
-For the demonstrated V4 direction use controlled flat fills, not incidental generator gradients, shadows or background texture. Recolour in place when only colour is requested. Library/example HEX values and the Qwen blue/green/gold choice are not universal defaults for all papers.
+For diagram geometry in the demonstrated V4 direction use controlled flat fills, not incidental generator gradients, shadows or background texture. Illustrative photo regions may retain natural colour, lighting and texture. Recolour in place when only colour is requested. Library/example HEX values and the Qwen blue/green/gold choice are not universal defaults for all papers.
 
 ## Reference-calibrated type and stroke
 
@@ -41,13 +41,13 @@ When only raster evidence exists, distinguish visual estimates from exact measur
 
 Use familiar serial/parallel/branch/merge/containment logic. Scientific relations determine connections; equal spacing and symmetry organize their presentation. Align same-type objects and arrow ports where feasible, and keep equal divisions truly equal. A full middle with a tapering, possibly irregular flattened-oval mass is a useful direction from this workflow; it never overrides the method or user canvas. Do not add an oval boundary or decorative mass just to satisfy a silhouette.
 
-Use peer-proportion observations for boxes, tokens, gaps and arrows. Place the major regions before detailed routes; use direct lines or simple smooth curves and reposition cluttered frames instead of drawing maze-like pipes. Preserve genuine multiple inputs and outputs. Supporting mature modules stay coarse; the actual contribution gets the useful expansion.
+Use peer-proportion observations for boxes, tokens, gaps and arrows. Use the source-grounded author-emphasis decision to allocate relative area, close-ups, image detail and internal expansion before placing major regions. Give the inferred primary focus clear visual prominence while keeping its scientific context legible. Place the major regions before detailed routes; use direct lines or simple smooth curves and reposition cluttered frames instead of drawing maze-like pipes. Preserve genuine multiple inputs and outputs. Supporting mature modules stay coarse; the actual contribution gets the useful expansion. In the dedicated pre-PNG1 image–framework design step, produce the concrete region plan and settle each region's block/image/geometry/hybrid choice using the [representation guidance](v4-workflow.md#representation-choices-before-the-first-draft). Use imaginative scene sequences and geometric overlays when they reveal the process better than extra model boxes. Record the example-image role and crop/overlay plan; leave visual invention open within the actual scientific dependencies.
 
 The text-free tiny-view action belongs **before the image-generation call**, including a requested later imagination call. It judges the plan's basic transmission and visual center, not the generated result. It never authorizes post-generation thumbnails, repeated image calls, automatic acceptance or SVG repair.
 
 ## Symbols and selective corner repair
 
-Shorten labels to meaningful established names; distinguish a role assigned to a known model from a new model type. Remove redundant multipliers/parentheses if unnecessary; do not replace a scientifically meaningful operation with a fashionable symbol.
+Mathematical labels use true subscripts/superscripts in generated prompts and native SVG text; conversion normalizes source-like notation without changing variable identity (see [SVG conversion](v4-workflow.md#svg-conversion)). Shorten labels to meaningful established names; distinguish a role assigned to a known model from a new model type. Remove redundant multipliers/parentheses if unnecessary; do not replace a scientifically meaningful operation with a fashionable symbol.
 
 For final mixed-corner repair, first identify the actual offending path and turn. Change only a confirmed hard turn inconsistent with its rounded partner. Use corresponding arcs with consistent radius/curvature and centrally symmetric opposite-turn treatment where applicable. Preserve endpoints, arrow ownership, direction and junctions. Do not change a correctly straight, smoothly curved, or consistently rounded arrow. A stroke's decorative round join does not make an unrounded centerline turn into an arc. Do not guarantee 100% detection; uncertainty is not permission to rewrite a correct path.
 
@@ -57,6 +57,8 @@ Write one coherent prompt after these choices, including:
 
 - scientific invariants and exact literal-versus-schematic quantities;
 - selected canvas and main transmission;
+- inferred author emphasis and its concrete visual hierarchy: enlarged/featured region, any close-up, and compressed supporting context;
+- the concrete region plan: realistic scene content for applicable inputs, outputs and intermediate processes; images that replace boxes; whole reused modules; and image–geometry overlays, with example-image status;
 - settled annotation requirements when a sheet is supplied;
 - Director-owned colour adjacency/whitespace, type/stroke calibration and meaningful local constructions;
 - concise required labels or explicit text-free mode;
