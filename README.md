@@ -10,6 +10,18 @@
 
 <p align="center"><img src="https://raw.githubusercontent.com/LawrenceRiver/FigFox-Gen-skill/main/assets/showcase/highlight-star.svg" width="16" height="16" alt=""> <strong>Creative Director reduces the AI look　创意师以具体依据去 AI 味</strong></p>
 
+<p align="center"><strong>Process evidence　严谨性与证据</strong></p>
+
+<p align="center"><a href="assets/showcase/d4rt-run.md#method-lock">Source-grounded details　正文依据与数量核对</a></p>
+
+<p align="center"><a href="assets/showcase/d4rt-run.md#references-and-director-decisions">Measured visual references　参考图比例与线条依据</a></p>
+
+<p align="center"><a href="assets/showcase/d4rt-run.md#annotation-decisions-and-final-handoff">Nine-category review trail　九类批注与修改记录</a></p>
+
+<p align="center"><a href="assets/showcase/verification.json">Artifact provenance and file checks　真实产物来源与文件核验</a></p>
+
+<p align="center"><a href="assets/showcase/d4rt-run.md">D4RT</a> · <a href="assets/showcase/wholebodyvla-run.txt">WholeBodyVLA</a> · <a href="assets/showcase/chordedit-run.md">ChordEdit</a></p>
+
 <p align="center"><strong>1.</strong> Read, prioritise, compose　读方法、找重点、设计图文组合</p>
 
 <p align="center"><strong>2.</strong> Design a text-free draft　创意师设计，生成无文字初稿</p>
