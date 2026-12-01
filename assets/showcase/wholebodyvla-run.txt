@@ -1,0 +1,21 @@
+WholeBodyVLA Method figure — independent FigFox-Gen V4 run
+
+Delivered: wholebodyvla-method.svg (native editable diagram, 9 independent embedded scene images), wholebodyvla-method.png (1864 × 848 rendered preview).
+Source paper: https://arxiv.org/pdf/2512.11047
+Scientific evidence: introduction and Sections 3.1, 3.2, 4.1; Appendix A.1 prose.
+References for visual language only: UniVLA, RSS 2025, Fig.2, https://arxiv.org/pdf/2505.06111 ; GR00T N1, Fig.2, https://arxiv.org/pdf/2503.14734 . No peer topology borrowed.
+
+Workflow: contribution/reuse analysis → image–framework region plan → dependency graph and measured peer proportions → small text-free layout plan → one initial text-free image generation → native SVG → nine-category annotation sheet → planned final image generation using original image and annotation sheet → native SVG → scoped colour / symbol / corner cleanup. Exactly two image generations; no retry or post-generation thumbnail loop.
+
+Blindness boundary: no other chat, historical design, prior output or target main framework image/caption was viewed. During selected appendix prose extraction, a small appendix data-collection/LAM diagram's textual labels were inadvertently included in tool output. Its image was never rendered, and those labels were not used for composition. This prevents claiming perfectly uncontaminated blindness across every method-related diagram.
+
+Scientific overview: separate manipulation and locomotion VQ-VAE LAMs provide discrete pseudo-actions to jointly pretrain a VLA; AgiBot-X2 teleoperation adapts the VLA and execution decoder. The decoder yields upper-body joint targets and lower-body command intents; independently simulation-trained, deployment-fixed LMO provides lower-body torques. Its curriculum progresses from basic gait to precision and stability with structured arm-motion replay.
+
+Known limitations preserved from the selected final generated image, as required by the local skill's direct-conversion contract:
+1. The AgiBot World manipulation region visually uses illustrative human hands rather than robot grippers. It must not be interpreted as an actual AgiBot dataset sample.
+2. A solid path from each reconstruction frame also reaches the pseudo-label token. Quantizer branches are present, but this extra path may incorrectly suggest reconstruction images generate latent labels.
+3. Robot state terminates at the LMO training-region boundary, and the discrete-intent label has no clear continuation into the LMO block. These are ambiguities in the generated diagram; scientifically, command and proprioception feed the deployed LMO policy, while curriculum training is offline.
+These are not silently repaired or claimed to be validated science. The artifact completes this requested V4 run but needs those local scientific corrections before publication.
+
+Native conversion / checks: XML parse succeeded; 52 native text nodes, 51 rectangles, 51 paths, 9 embedded image crops. Scene texture is raster; text, code grids, module geometry, gait glyphs, waveforms and connections are editable. No whole-figure raster wrapper and no external image dependencies. Reconstruction-loss indices use native subscripts. Preview rendered using librsvg.
+Final local corner cleanup: input-image rounded pair made consistent (12-unit curvature); latent-mani two opposite turns given symmetric 5-unit curvature. Endpoints, branch ownership and direction preserved. All other paths left unchanged. Diagram fills flattened; illustrative imagery preserved.

@@ -1,26 +1,70 @@
-# FigFox-Gen-skill
+<h1 align="center">FigFox-Gen-skill · V4</h1>
 
-将论文方法转成科研图的 agent skill，交付可编辑的 SVG 文字、形状、几何和连线，并在需要时结合场景图片。
+<p align="center">• <strong>先生成版面，再生成文字，保留手绘式的作图过程。 / Layout first, text second, following a drawing-first process.</strong></p>
 
-[English](README.md) · [Skill 指令](SKILL.md) · [完整流程](references/v4-workflow.md) · [绘图判断](references/v4-insights.md) · [创意师](references/v4-director.md)
+<p align="center">• <strong>突出创新点，复用模型通常简化为整块。 / Feature the contribution; usually simplify reused models into whole blocks.</strong></p>
 
-## 如何绘图
+<p align="center">• <strong>图片与几何结合，让场景和方法一眼可懂。 / Combine scene imagery and geometry to make the method clear at a glance.</strong></p>
 
-1. 阅读方法正文，依据文本推断作者最希望读者注意哪里，并区分作者的强调重点与独立核实的原创性。
-2. 在生成前单独设计图片与框架的组合：重点区域放大和展开，复用的支撑模型通常保留整块；逐区决定输入、输出和中间过程使用什么具体图片、几何或模块。图片可以取代相应流程区域，也可以叠加可编辑的几何表达。
-3. 规划科学依赖和布局，再生成已经包含所选图片的无文字初稿。
-4. 将初稿转为原生 SVG 并批注，把批注图和原图一起用于计划中的最终生成；再转为 SVG，完成限定范围的局部整理。
+<p align="center">• <strong>链路中结合 SVG 转换，但目前对 SVG 质量仍不够满意。 / SVG conversion is part of the workflow, though its quality is not yet satisfactory.</strong></p>
 
-数学索引使用真正的上下标。场景图片可裁切为独立嵌入元素，箭头、几何和标签保持可编辑。示例图片与论文实测结果明确区分；盲重建时不查看目标框架图及图注。
+<p align="center">• <strong>保留创意师：以具体、实在的视觉依据去掉 AI 味。 / Keep the Creative Director: use concrete visual evidence to reduce the generic AI look.</strong></p>
 
-普通新图请求完成全流程；只批注、选定图直接转 SVG、指定局部修改等请求按对应范围结束。缩小布局观察用于生成前，不做生成后的自动验收或重试循环。
+<p align="center"><strong>1.</strong> 阅读方法，判断作者重点，设计图片与框架的组合。 / Read the method, infer the author’s focus, and design the image–framework composition.</p>
 
-## 安装与使用
+<p align="center"><strong>2.</strong> 创意师整合布局与风格，先生成含图片的无文字初稿。 / The Creative Director integrates layout and style, then generates a text-free draft with imagery.</p>
 
-```bash
-npx skills@latest add LawrenceRiver/FigFox-Gen-skill --skill FigFox-Gen-skill
-```
+<p align="center"><strong>3.</strong> 将初稿转成 SVG，完成九类批注。 / Convert the draft to SVG and annotate it across nine categories.</p>
 
-调用 `$FigFox-Gen-skill`，提供方法文字或论文及所需图的任务。以 `main` 上的当前指令为准，通过 Git 直接维护，不使用编号 GitHub Releases 发布。
+<p align="center"><strong>4.</strong> 结合原图与批注生成第二版 PNG，并附加 SVG。 / Generate the second PNG from the original and annotations, with SVG as an additional output.</p>
 
-[配色库](references/palette-library.json)用于初步探索。[海报支线](skills/posfox-gen/SKILL.md)仅在明确要求科研海报时使用。旧实现可从 [Git 历史](references/versions.md)读取。
+<p align="center"><img src="assets/showcase/workflow.png" alt="FigFox V4 workflow" width="100%"></p>
+
+<p align="center">以 D4RT 为例的 V4 作图链路。 / The V4 workflow illustrated with D4RT.</p>
+
+<p align="center"><a href="https://github.com/LawrenceRiver/FigFox-Gen-skill/tree/v3.1.0"><strong>V3</strong></a> · 以真实 SVG 参考，统筹内容、配色与整体构图。 / Use genuine SVG references to integrate content, colour and composition.</p>
+
+<p align="center"><a href="https://github.com/LawrenceRiver/FigFox-Gen-skill/tree/v2.1.0"><strong>V2</strong></a> · 尝试加入正 C、反 C 等结构模块。 / Explore C-shaped, reverse-C and other structural modules.</p>
+
+<p align="center"><a href="https://github.com/LawrenceRiver/FigFox-Gen-skill/tree/v1.0.0"><strong>V1</strong></a> · 极简创意师代生。 / Minimal generation led by a Creative Director.</p>
+
+<p align="center"><strong>D4RT</strong> · <a href="https://openaccess.thecvf.com/content/CVPR2026/papers/Zhang_Efficiently_Reconstructing_Dynamic_Scenes_One_D4RT_at_a_Time_CVPR_2026_paper.pdf">PDF</a> · <a href="assets/showcase/d4rt-final.svg">SVG</a></p>
+
+<p align="center"><img src="assets/showcase/d4rt-stage2.png" alt="D4RT — second generated PNG" width="100%"></p>
+
+<p align="center"><strong>WholeBodyVLA</strong> · <a href="https://arxiv.org/pdf/2512.11047">PDF</a> · <a href="assets/showcase/wholebodyvla-final.svg">SVG</a></p>
+
+<p align="center"><img src="assets/showcase/wholebodyvla-stage2.png" alt="WholeBodyVLA — second generated PNG" width="100%"></p>
+
+<p align="center"><strong>ChordEdit</strong> · <a href="https://openaccess.thecvf.com/content/CVPR2026/papers/Lu_ChordEdit_One-Step_Low-Energy_Transport_for_Image_Editing_CVPR_2026_paper.pdf">PDF</a> · <a href="assets/showcase/chordedit-final.svg">SVG</a></p>
+
+<p align="center"><img src="assets/showcase/chordedit-stage2.png" alt="ChordEdit — second generated PNG" width="100%"></p>
+
+<table>
+<tr><th align="center">D4RT</th><th align="center">WholeBodyVLA</th><th align="center">ChordEdit</th></tr>
+<tr>
+<td align="center">无文字初稿 / Text-free draft<br><img src="assets/showcase/d4rt-stage1.png" alt="D4RT — Text-free draft" width="100%"></td>
+<td align="center">无文字初稿 / Text-free draft<br><img src="assets/showcase/wholebodyvla-stage1.png" alt="WholeBodyVLA — Text-free draft" width="100%"></td>
+<td align="center">无文字初稿 / Text-free draft<br><img src="assets/showcase/chordedit-stage1.png" alt="ChordEdit — Text-free draft" width="100%"></td>
+</tr>
+<tr>
+<td align="center">首次 SVG / Initial SVG<br><img src="assets/showcase/d4rt-stage1-svg.png" alt="D4RT — Initial SVG" width="100%"></td>
+<td align="center">首次 SVG / Initial SVG<br><img src="assets/showcase/wholebodyvla-stage1-svg.png" alt="WholeBodyVLA — Initial SVG" width="100%"></td>
+<td align="center">首次 SVG / Initial SVG<br><img src="assets/showcase/chordedit-stage1-svg.png" alt="ChordEdit — Initial SVG" width="100%"></td>
+</tr>
+<tr>
+<td align="center">批注 / Annotations<br><img src="assets/showcase/d4rt-annotation.png" alt="D4RT — Annotations" width="100%"></td>
+<td align="center">批注 / Annotations<br><img src="assets/showcase/wholebodyvla-annotation.png" alt="WholeBodyVLA — Annotations" width="100%"></td>
+<td align="center">批注 / Annotations<br><img src="assets/showcase/chordedit-annotation.png" alt="ChordEdit — Annotations" width="100%"></td>
+</tr>
+<tr>
+<td align="center">第二版 PNG / Second PNG<br><img src="assets/showcase/d4rt-stage2.png" alt="D4RT — Second PNG" width="100%"></td>
+<td align="center">第二版 PNG / Second PNG<br><img src="assets/showcase/wholebodyvla-stage2.png" alt="WholeBodyVLA — Second PNG" width="100%"></td>
+<td align="center">第二版 PNG / Second PNG<br><img src="assets/showcase/chordedit-stage2.png" alt="ChordEdit — Second PNG" width="100%"></td>
+</tr>
+<tr>
+<td align="center">附加 SVG / Additional SVG<br><a href="assets/showcase/d4rt-final.svg"><img src="assets/showcase/d4rt-final-svg.png" alt="D4RT — Additional SVG" width="100%"></a></td>
+<td align="center">附加 SVG / Additional SVG<br><a href="assets/showcase/wholebodyvla-final.svg"><img src="assets/showcase/wholebodyvla-final-svg.png" alt="WholeBodyVLA — Additional SVG" width="100%"></a></td>
+<td align="center">附加 SVG / Additional SVG<br><a href="assets/showcase/chordedit-final.svg"><img src="assets/showcase/chordedit-final-svg.png" alt="ChordEdit — Additional SVG" width="100%"></a></td>
+</tr>
+</table>
