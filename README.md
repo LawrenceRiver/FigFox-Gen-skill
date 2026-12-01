@@ -22,11 +22,11 @@
 
 <p align="center">The V4 workflow illustrated with D4RT.　以 D4RT 为例的 V4 作图链路。</p>
 
-<p align="center"><a href="https://github.com/LawrenceRiver/FigFox-Gen-skill/tree/v3.1.0"><strong>V3</strong></a> · Overall design　整体设计</p>
+<p align="center"><a href="history/v3.md"><strong>V3</strong></a> · Overall design　整体设计</p>
 
-<p align="center"><a href="https://github.com/LawrenceRiver/FigFox-Gen-skill/tree/v2.1.0"><strong>V2</strong></a> · C-shaped structure exploration　正 C、反 C 等结构探索</p>
+<p align="center"><a href="history/v2.md"><strong>V2</strong></a> · C-shaped structure exploration　正 C、反 C 等结构探索</p>
 
-<p align="center"><a href="https://github.com/LawrenceRiver/FigFox-Gen-skill/tree/v1.0.0"><strong>V1</strong></a> · Minimal Creative Director generation　极简创意师代生</p>
+<p align="center"><a href="history/v1.md"><strong>V1</strong></a> · Minimal Creative Director generation　极简创意师代生</p>
 
 <p align="center"><strong>D4RT</strong> · <a href="https://openaccess.thecvf.com/content/CVPR2026/papers/Zhang_Efficiently_Reconstructing_Dynamic_Scenes_One_D4RT_at_a_Time_CVPR_2026_paper.pdf">PDF</a> · <a href="assets/showcase/d4rt-final.svg">SVG</a></p>
 
