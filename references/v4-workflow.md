@@ -1,6 +1,6 @@
 # V4 workflow and stage contracts
 
-This workflow follows the demonstrated interaction rather than carrying over every older constraint. A new scientific-figure request without a narrower stage uses the complete route through editable SVG: initial text-free generation, conversion, annotation, final imagination, conversion and scoped final cleanup. Initial and final imagination are distinct planned stages, not error-triggered retries. A single candidate is the current source; no generic approval gate is needed to continue the already requested complete route. Explicit user source selection or stage limits override this default. Do not recreate earlier research or force the full sequence onto a request for an existing artifact.
+Read [the drawing insights](v4-insights.md) for the judgment behind each visual decision. This workflow follows the demonstrated interaction rather than carrying over every older constraint. A new scientific-figure request without a narrower stage uses the complete route through editable SVG: initial text-free generation, conversion, annotation, final imagination, conversion and scoped final cleanup. Initial and final imagination are distinct planned stages, not error-triggered retries. A single candidate is the current source; no generic approval gate is needed to continue the already requested complete route. Explicit user source selection or stage limits override this default. Do not recreate earlier research or force the full sequence onto a request for an existing artifact.
 
 ## Method and scientific abstraction
 

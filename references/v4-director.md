@@ -2,6 +2,8 @@
 
 Creative Director integrates the entire figure: communicative purpose, contribution emphasis, useful local constructions, composition, flow, density, exact text and visual coherence. Do not reduce the role to filling preselected boxes. These modules are callable capabilities, **not extra chronological workflow stages**. Call only those relevant to the current request and preserve user-locked choices.
 
+Use the [drawing judgments](v4-insights.md) as reasoning inputs, especially sections 7–19. A module call should return concrete choices and their evidence, not repeat a generic rule: chosen abstraction/geometry, measured proportions, colour adjacency, type/stroke mapping, or exact symbol/path targets.
+
 ## Colour and whitespace
 
 For the initial text-free exploration, a suitable installed FigFox palette-library group is available as a starting palette. During evidence-led refinement, inspect one complete genuine scientific figure in the intended colour families; retain source identity, actual paints and useful spatial relations. Do not require the source paper's topic to match the target.

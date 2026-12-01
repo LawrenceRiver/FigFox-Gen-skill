@@ -17,6 +17,10 @@ Follow the user's current stage and selected artifact. A later correction replac
 - Ordinary paper figures use V4 below. “Only annotate” means an overlay, not repairs. “Use the first image; directly convert to SVG” means convert that image and stop. “Only symbols and colours” limits edits to those attributes.
 - One generated image per requested generation stage. No automatic retry, post-generation thumbnail acceptance, arrow correction, or regeneration loop. Do not delay a selected-image SVG conversion with visual acceptance tests. Basic file validity and requested rendering do not authorize repairs.
 
+## Drawing judgments
+
+Read [the drawing insights](references/v4-insights.md) once when planning a new figure; apply only relevant sections to a narrow edit. These are operational judgments, not an optional archive: reader order differs from prose order, abstraction differs from role naming, visual alignment differs from scientific dependency, and matching colour families differs from copying a palette. Reference roles and measurement-based proportions guide actual Director decisions.
+
 ## Workflow
 
 An unqualified new scientific-figure request uses the complete V4 route below, ending with editable SVG: initial text-free image → native SVG → annotation sheet → annotation-informed final image → native SVG → scoped final cleanup. These are two distinct planned generation stages, not retries. With a single candidate, use it as the current source without an approval pause; a user-selected candidate always overrides it. A stage-specific request enters and ends at that stage.
@@ -40,4 +44,4 @@ Read [the V4 workflow](references/v4-workflow.md) for the current stage, handoff
 
 Parallelise only independent reads/analyses of a fixed shared input; return separate observations to one integrator. Reference searches can run together, and review categories can inspect the same immutable SVG in parallel. Content decisions precede Mermaid; peer measurements precede canvas choice; all references needed for the current stage precede Director integration. Serialize decisions, image calls, annotation composition and all edits to a shared SVG. [Details](references/v4-workflow.md#parallel-work).
 
-The V1–V3 examples and `scripts/figure_workflow.py` remain historical/replay tools, not a V4 compiler or prerequisite. V4 does not require Contexts1–3, a fixed word quota, an SVG-only restriction for every peer image, a single-port rule, a rectangular composition, or generation after conversion. [Versions](references/versions.md) · [Accepted and discarded decisions](references/v4-decisions.md).
+V1–V3 implementations and examples are accessible through [historical Git references](references/versions.md), not bundled in V4. No legacy compiler, reference-image pack, test suite or release asset is required to use V4. The small [palette library](references/palette-library.json) remains available for initial exploration. V4 does not require Contexts1–3, a fixed word quota, SVG-only peer images, a single-port rule or a filled rectangle. [Accepted/discarded decisions](references/v4-decisions.md).

@@ -1,60 +1,25 @@
 # FigFox-Gen-skill · V4
 
-从 Methodology 出发，以模块化创意师、可编辑 SVG 和明确的批注交接完成科研框架图。**当前版本：4.0.0。**
+从 Methodology 规划科研图，最终直接交付原生可编辑 SVG。
 
-[English](README.md) · [Skill 入口](SKILL.md) · [V4 流程](references/v4-workflow.md) · [创意师模块](references/v4-director.md) · [版本说明](references/versions.md)
-
-## 工作流程
+[Skill](SKILL.md) · [流程 / Workflow](references/v4-workflow.md) · [绘图见解](references/v4-insights.md) · [创意师 / Director](references/v4-director.md) · [保留与弃用](references/v4-decisions.md) · [历史版本](references/versions.md)
 
 ```text
-方法原文 → 通俗解释 / 创新点 / 公认模块
-  → 同细节度竞品图 + 实测画幅区间
-  → Mermaid 逻辑 + 无文字视觉规划
-  → 创意师整合 + 仅在生成前缩小观察 → 初图（PNG1）
-  → 选定图转可编辑 SVG → 九类批注覆盖层
-  → 批注图纸 + 原框架 → 创意师 / 按请求生成最终想象图
-  → 选定图转 SVG → 限定范围的符号 / 配色 / 已确认的弯折混用修复
+Methodology → contribution / recognised modules → peer geometry / canvas
+  → Mermaid + text-free plan → Director + pre-generation tiny-view planning
+  → initial image → native SVG → annotation sheet
+  → annotation sheet + original → final imagination → native SVG
+  → scoped symbols / colours / confirmed mixed-corner repair
 ```
 
-普通新图请求默认完成 V4 到可编辑 SVG；指定阶段的请求只进入并完成该阶段。最终直接交付可编辑 SVG，PNG 仅为中间图或预览。从用户当前指定的阶段继续。**只批注不修改；用户选第一张就直接转 SVG。** 不做生成后缩小验收，不自动修图或循环重生成。
+普通新图请求完成全流程；指定“只批注”“第一张直接转 SVG”“只改符号配色”则严格按该范围结束。缩小观察只用于生成前，不做生成后验收或自动重生成。
 
-- **内容粒度：**让通用领域审稿员看懂基础逻辑，保留专业固定词汇；区分模型本体、任务角色和中间数据。成熟部分概括，创新环节按需要展开。
-- **竞品参考：**找真实、同赛道、细节程度相近的图；实测画幅，在竞品长宽比之间选择。借鉴几何和空间，不移植对方的科学拓扑。
-- **视觉组织：**串联、并联、分支、汇合和反馈用熟悉的基础逻辑；能对齐、居中、等分、等距的尽量统一。视觉中部饱满，上下适度收拢；不是增加椭圆外框。
-- **模块化创意师（Creative Director）：**配色留白、几何传导、符号、字体线宽都是按需调用的能力，不另加顺序步骤。字体粗细和图形边框/箭头粗度依据一张真实参考图，在统一尺度下不超出其最细—最粗区间；保持层级比例并适度收窄，避免细线过细。
-- **安全并行：**固定方法说明下的独立参考搜索，以及同一不可变 SVG 上的分组分析可以并行。统一汇总后再决策；依赖步骤和共享 SVG 的写入保持串行。
-- **九类批注：**间距、科学几何与数量、命名、对齐、箭头逻辑、配色、插图占位、层叠、字体线条。间距红圈、框名黑字、每类不同颜色的批注框；建议不等于修改授权。
-- **最后局部修复：**只处理已讨论的符号和配色，以及确认存在的弯折混用转角。对应圆弧保持一致、适用时中心对称；不改起终点、连接关系和原本合格的箭头。
+创意师按需调用配色、字体线宽、几何传导、符号与局部修复模块；不是增加顺序步骤。独立取证和同版 SVG 的分析可并行，决策与共享 SVG 修改串行。
 
-盲画练习只遮住目标框架图和图注，保留周围正文；不通过网络偷看同一张原图。架构和数量可以查原始正文、真实 checkpoint 和官方实现。
-
-## 安装与调用
+字体与线宽遵循一张真实参考的粗细范围与层级，适度收窄；最后只修确认弯折混用的转角，不改合格箭头。完整判断依据见绘图见解，不能只读流程图。
 
 ```bash
 npx skills@latest add LawrenceRiver/FigFox-Gen-skill --skill FigFox-Gen-skill
 ```
 
-可加 `-a codex` 选择 Codex，或 `-g` 安装到用户范围。调用 `$FigFox-Gen-skill`。已有安装需显式更新并保留本地定制。V4 直接使用当前环境的图像生成、文件和 SVG 渲染能力；不要求运行旧编译器。
-
-请求可以是完整流程，也可以是“只批注”“第一张直接转 SVG”“只检查符号和配色”。后续纠正覆盖之前的选择，不重启全部流程。
-
-## 历史版本与资料
-
-V1–V3 的已发布历史保持不变。[V3 v3.1.0](https://github.com/LawrenceRiver/FigFox-Gen-skill/tree/v3.1.0) 和[归档入口](references/v3-skill.md)保留旧流程。[现有 V3 案例](examples/v3.1/README.md)不冒充 V4 结果。
-
-历史资料包保留**恰好 30 张完整**的 FigureBench development 图和配色库；**普通用户无需下载 FigureBench**。它们可供参考，不是 V4 必经步骤。[来源](assets/figurebench-references/index.json)。数据集收录不等于获得第三方图片的再发布许可。
-
-`scripts/figure_workflow.py` 和原 schema 仅用于显式要求的历史重放；不把 Contexts1–3、固定字数、所有竞品只能用 SVG 或几何预检重新强加到 V4。详见[保留与弃用决策](references/v4-decisions.md)。
-
-## 科研海报支线
-
-只有明确要求制作科研/学术海报时才进入[海报支线](skills/posfox-gen/SKILL.md)。其 PNG 交付范围不变；PDF 或海报形状参考不自动改变任务类型。
-
-## 维护检查
-
-```bash
-python scripts/check_installation.py
-python -m unittest discover -s tests -q
-```
-
-这些检查验证安装与保留的工具，不验收生成图片，也不触发修图循环。[V4 行为检查记录](references/v4-validation.md)。
+GitHub Releases 不是 skill 运行依赖。当前版本不再携带旧编译器、旧测试、旧示例和大图包；通过 Git 历史读取它们。[配色库](references/palette-library.json)及[明确请求才调用的海报支线](skills/posfox-gen/SKILL.md)保留。
