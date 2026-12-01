@@ -22,7 +22,7 @@
 
 <p align="center">The V4 workflow illustrated with D4RT.　以 D4RT 为例的 V4 作图链路。</p>
 
-<p align="center"><a href="https://github.com/LawrenceRiver/FigFox-Gen-skill/tree/v3.1.0"><strong>V3</strong></a> · SVG references, unified design　SVG 参考，整体设计</p>
+<p align="center"><a href="https://github.com/LawrenceRiver/FigFox-Gen-skill/tree/v3.1.0"><strong>V3</strong></a> · Overall design　整体设计</p>
 
 <p align="center"><a href="https://github.com/LawrenceRiver/FigFox-Gen-skill/tree/v2.1.0"><strong>V2</strong></a> · C-shaped structure exploration　正 C、反 C 等结构探索</p>
 
