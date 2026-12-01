@@ -1,3 +1,5 @@
+> Historical V3 reference. Use only for explicit legacy replay; V4 defaults are in [v4-workflow.md](v4-workflow.md).
+
 # SVG-reference workflow contract
 
 Active new runs use style-brief `workflow_policy: "svg-reference-v1"`, Context1 `reference_policy: "svg-only"`, Context3 `reference_strategy: "essential-only"`, and palette `source_mode: "svg-reference"`. Legacy fixed-library artifacts are for archival replay only.

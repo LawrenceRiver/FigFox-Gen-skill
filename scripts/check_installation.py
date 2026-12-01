@@ -17,6 +17,9 @@ REPOSITORY_ROOT = Path(__file__).resolve().parents[1]
 
 _REQUIRED_FILES = (
     "SKILL.md",
+    "references/v4-workflow.md",
+    "references/v4-director.md",
+    "references/v4-decisions.md",
     "requirements.txt",
     "references/figurebench-visual-selection.md",
     "references/palette-library.json",

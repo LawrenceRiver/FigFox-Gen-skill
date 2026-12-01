@@ -1,6 +1,6 @@
 interface:
-  display_name: "FigFox-Gen-skill V3"
-  short_description: "Create scientific figures with SVG evidence and Director-owned colour"
-  default_prompt: "Use $FigFox-Gen-skill to identify a Methodology task track, inspect genuine SVG-only inspected peer figures and internal topology, develop essential SVG replacements and complete style traits in parallel, select a dedicated complete other-track SVG for colour rather than a library, have Creative Director decide mature adjacency/separation, derived colours, whitespace, meaningful detail and base-frame positions with basic straight or simple curved paths, preserve one input/output per ordinary frame, record exact ports/path points and pass grid/route preflight, then generate one PNG1 and inspect actual pixels."
+  display_name: "FigFox-Gen-skill V4"
+  short_description: "Methodology figures with modular Creative Director"
+  default_prompt: "Use $FigFox-Gen-skill V4 to deliver this Methodology figure as native editable SVG, continue at my requested stage, use the modular Creative Director with reference-calibrated type and stroke, parallelise only independent work, inspect tiny layouts only before generation, and preserve annotation-only or selected-image SVG conversion scope."
 policy:
   allow_implicit_invocation: true

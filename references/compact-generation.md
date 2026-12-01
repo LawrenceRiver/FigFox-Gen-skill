@@ -1,3 +1,5 @@
+> Historical V3 reference. Use only for explicit legacy replay; V4 defaults are in [v4-workflow.md](v4-workflow.md).
+
 # Active SVG-reference handoff
 
 New-run rules and schemas are in [svg-reference-workflow.md](svg-reference-workflow.md). They take precedence over the legacy library/orthogonal-only details below. Never run palette-library selection for a new SVG task.

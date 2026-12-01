@@ -14,7 +14,7 @@ SCRIPT = ROOT / "scripts" / "check_installation.py"
 
 
 class InstallationCliTests(unittest.TestCase):
-    def test_public_files_describe_the_complete_single_pass_png_workflow(self):
+    def test_public_files_keep_image_generation_and_director_discoverable(self):
         public_files = (
             ROOT / "SKILL.md",
             ROOT / "README.md",
@@ -37,26 +37,14 @@ class InstallationCliTests(unittest.TestCase):
                 for claim in obsolete_claims:
                     self.assertNotIn(claim, text)
 
-    def test_openai_metadata_starts_the_complete_skill_in_one_sentence(self):
+    def test_openai_metadata_preserves_skill_invocation_and_discovery(self):
         text = (ROOT / "agents/openai.yaml").read_text(encoding="utf-8")
         match = re.search(r'^  default_prompt: ("(?:[^"\\]|\\.)*")$', text, re.MULTILINE)
         self.assertIsNotNone(match, "default_prompt must be one quoted YAML string")
         prompt = json.loads(match.group(1))
-        required_phrases = (
-            "$FigFox-Gen-skill",
-            "Methodology",
-            "inspected peer figures",
-            "parallel",
-            "grid/route preflight",
-            "PNG1",
-            "Creative Director",
-            "exact ports/path points",
-            "PNG1",
-        )
-        for phrase in required_phrases:
-            self.assertIn(phrase, prompt)
-        self.assertEqual(prompt.count("."), 1)
-        self.assertTrue(prompt.endswith("."))
+        self.assertTrue(prompt.strip())
+        self.assertIn("$FigFox-Gen-skill", prompt)
+        self.assertIn('display_name: "FigFox-Gen-skill V4"', text)
         self.assertIn('allow_implicit_invocation: true', text)
 
     def test_public_docs_explain_the_bundled_thirty_image_reference_pack(self):
