@@ -1,5 +1,7 @@
 <h1 align="center">FigFox-Gen-skill · V4</h1>
 
+https://github.com/user-attachments/assets/988ffad4-d89b-42d4-972c-d610d778e032
+
 <p align="center"><img src="https://raw.githubusercontent.com/LawrenceRiver/FigFox-Gen-skill/main/assets/showcase/highlight-star.svg" width="16" height="16" alt=""> <strong>Layout first, text second　先版面，后文字，像手绘一样作图</strong></p>
 
 <p align="center"><img src="https://raw.githubusercontent.com/LawrenceRiver/FigFox-Gen-skill/main/assets/showcase/highlight-star.svg" width="16" height="16" alt=""> <strong>Feature novelty; simplify reused models　突出创新，复用模型简化成块</strong></p>
