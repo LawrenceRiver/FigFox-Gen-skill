@@ -36,6 +36,14 @@ https://github.com/user-attachments/assets/988ffad4-d89b-42d4-972c-d610d778e032
 
 <p align="center">The V4 workflow illustrated with D4RT.　以 D4RT 为例的 V4 作图链路。</p>
 
+<p align="center">Install only the skill, then provide your paper.　仅安装 skill，再把论文交给它。</p>
+
+```text
+npx skills@latest add https://github.com/LawrenceRiver/FigFox-Gen-skill/tree/skill --skill FigFox-Gen-skill
+
+$FigFox-Gen-skill Generate a scientific figure from this paper’s method: <PDF URL>
+```
+
 <p align="center"><a href="history/v3.md"><strong>V3</strong></a> · Overall design　整体设计</p>
 
 <p align="center"><a href="history/v2.md"><strong>V2</strong></a> · C-shaped structure exploration　正 C、反 C 等结构探索</p>
